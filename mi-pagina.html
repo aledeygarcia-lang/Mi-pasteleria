@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="px-6 py-4">
+            <h1 class="text-2xl font-bold text-gray-800 text-center">Bienvenido a mi página</h1>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-indigo-600 shadow-md">
+        <div class="px-4 py-3">
+            <ul class="flex justify-around text-white font-medium">
+                <li><a href="#inicio" class="hover:text-indigo-200 transition-colors duration-200 px-3 py-2 rounded-lg hover:bg-indigo-700">Inicio</a></li>
+                <li><a href="#acerca" class="hover:text-indigo-200 transition-colors duration-200 px-3 py-2 rounded-lg hover:bg-indigo-700">Acerca</a></li>
+                <li><a href="#contacto" class="hover:text-indigo-200 transition-colors duration-200 px-3 py-2 rounded-lg hover:bg-indigo-700">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="px-6 py-8 space-y-8">
+        <!-- Inicio Section -->
+        <section id="inicio" class="bg-white rounded-xl shadow-lg p-6">
+            <h2 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-indigo-200 pb-2">Sección de ejemplo</h2>
+            <p class="text-gray-600 leading-relaxed mb-6">Este es un párrafo de prueba para mi página web.</p>
+            
+            <!-- Image placeholder -->
+            <div class="bg-gradient-to-r from-indigo-400 to-purple-500 rounded-lg p-8 text-center mb-4">
+                <svg class="w-16 h-16 mx-auto text-white mb-3" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z" clip-rule="evenodd"></path>
+                </svg>
+                <p class="text-white font-medium">Imagen de ejemplo</p>
+            </div>
+        </section>
+
+        <!-- Acerca Section -->
+        <section id="acerca" class="bg-white rounded-xl shadow-lg p-6">
+            <h2 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-indigo-200 pb-2">Acerca</h2>
+            <p class="text-gray-600 leading-relaxed">Aquí puedes agregar información sobre ti o tu proyecto. Esta sección está lista para que añadas tu contenido personalizado.</p>
+        </section>
+
+        <!-- Contacto Section -->
+        <section id="contacto" class="bg-white rounded-xl shadow-lg p-6">
+            <h2 class="text-xl font-semibold text-gray-800 mb-4 border-b-2 border-indigo-200 pb-2">Contacto</h2>
+            <p class="text-gray-600 leading-relaxed mb-4">¿Tienes alguna pregunta? No dudes en contactarme.</p>
+            <div class="space-y-3">
+                <div class="flex items-center text-gray-600">
+                    <svg class="w-5 h-5 mr-3 text-indigo-500" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                        <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+                    </svg>
+                    <span>ejemplo@email.com</span>
+                </div>
+                <div class="flex items-center text-gray-600">
+                    <svg class="w-5 h-5 mr-3 text-indigo-500" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path>
+                    </svg>
+                    <span>Tu ubicación</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6 mt-12">
+        <div class="px-6 text-center">
+            <p class="text-gray-300">© 2025 Mi Sitio Web</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9715d7a345c6b9e1',t:'MTc1NTU2NjU3Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
