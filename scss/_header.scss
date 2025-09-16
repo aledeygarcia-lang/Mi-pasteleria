@@ -1,0 +1,21 @@
+header {
+  nav {
+    ul {
+      list-style: none;
+      display: flex;
+      gap: $spacing;
+
+      li {
+        a {
+          color: white;
+          text-decoration: none;
+          @include transition(0.3s);
+
+          &:hover {
+            color: $secondary;
+          }
+        }
+      }
+    }
+  }
+}
